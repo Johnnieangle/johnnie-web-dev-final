@@ -1,0 +1,28 @@
+/* Custom CSS (Johnnie) — layered on Bootstrap */
+:root{
+  --brand: #B4558D;
+  --brand-2: #F2C2D9;
+  --ink: #0f172a;
+}
+.navbar{ backdrop-filter: blur(10px); }
+.navbar-brand{ letter-spacing: .6px; }
+.hero{
+  background:
+    radial-gradient(900px 480px at 12% 20%, rgba(180,85,141,.18), transparent 60%),
+    radial-gradient(800px 420px at 85% 10%, rgba(242,194,217,.35), transparent 65%),
+    linear-gradient(180deg, #ffffff, #fff7fb);
+}
+.hero-card{
+  border: 1px solid rgba(15,23,42,.10);
+  box-shadow: 0 20px 45px rgba(15,23,42,.08);
+}
+.btn-brand{ background: var(--brand); border-color: var(--brand); }
+.btn-brand:hover{ filter: brightness(.95); }
+.badge-skill{
+  background: rgba(180,85,141,.08);
+  border: 1px solid rgba(180,85,141,.22);
+  color: var(--ink);
+  font-weight: 600;
+}
+.section-title{ letter-spacing: .4px; }
+a{ text-underline-offset: 3px; text-decoration-thickness: 2px; }
